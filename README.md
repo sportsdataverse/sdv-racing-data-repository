@@ -53,7 +53,7 @@ Files are named `{year}_{folder}.csv`. Lap times are `{year}_{race_id}_lap_times
 
 ### **Racing Reference, `racing_reference/{series}/`**
 
-Each series has a `schedule/` and a `race_results/` folder, with one file per season.
+Each series has a `schedule/` folder and most have a `race_results/` folder, with one file for each season that has data.
 
 | Series | Folder | Seasons |
 |---|---|---|
@@ -64,9 +64,9 @@ Each series has a `schedule/` and a `race_results/` folder, with one file per se
 | ARCA East and West | `nascar_arca_east`, `nascar_arca_west` | 1954-2019, 1987-2019 |
 | IndyCar | `indycar` | 1996-2024 |
 | CART | `cart` | 1979-2007 |
-| USAC Champ Car | `usac_champ_car` | 1905-1995 |
+| USAC Champ Car | `usac_champ_car` | 1905-1995 with gaps, no 1953 results |
 | Indy Lights | `indy_lights` | 1986-2022 |
-| Supercars | `supercars_championship` | from 1995, schedules only |
+| Supercars | `supercars_championship` | 1995-2022, schedules only |
 
 The folder also has the NASCAR modified and regional tours, IROC, A1 Grand Prix and several late model tours.
 
@@ -151,8 +151,8 @@ NASCAR at 04:30 UTC. Neither has added new results since spring 2024.
 
 | workflow | schedule | last run |
 |---|---|---|
-| [![update_racing_reference.yml](https://github.com/sportsdataverse/sdv-racing-data-repository/actions/workflows/update_racing_reference.yml/badge.svg)](https://github.com/sportsdataverse/sdv-racing-data-repository/actions/workflows/update_racing_reference.yml) | daily 00:00 UTC in Feb-Nov | never run |
-| [![weekly_nascar_update.yml](https://github.com/sportsdataverse/sdv-racing-data-repository/actions/workflows/weekly_nascar_update.yml/badge.svg)](https://github.com/sportsdataverse/sdv-racing-data-repository/actions/workflows/weekly_nascar_update.yml) | daily 04:30 UTC in Feb-Nov | never run |
+| [![update_racing_reference.yml](https://github.com/sportsdataverse/sdv-racing-data-repository/actions/workflows/update_racing_reference.yml/badge.svg)](https://github.com/sportsdataverse/sdv-racing-data-repository/actions/workflows/update_racing_reference.yml) | daily 00:00 UTC in Feb-Nov | no recent run |
+| [![weekly_nascar_update.yml](https://github.com/sportsdataverse/sdv-racing-data-repository/actions/workflows/weekly_nascar_update.yml/badge.svg)](https://github.com/sportsdataverse/sdv-racing-data-repository/actions/workflows/weekly_nascar_update.yml) | daily 04:30 UTC in Feb-Nov | no recent run |
 
 <!-- END GENERATED: status -->
 
